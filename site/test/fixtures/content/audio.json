@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "stories": {
+    "the-first-lantern": {
+      "seconds": 90,
+      "bytes": 720123,
+      "generatedAt": "2026-10-12T10:00:00.000Z"
+    },
+    "the-tin-whistle": {
+      "seconds": 80,
+      "bytes": 640456,
+      "generatedAt": "2026-10-13T10:00:00.000Z"
+    },
+    "the-fisherman-and-his-wife": {
+      "seconds": 70,
+      "bytes": 560789,
+      "generatedAt": "2026-10-11T10:00:00.000Z"
+    },
+    "the-last-train-home": {
+      "seconds": 60,
+      "bytes": 480321,
+      "generatedAt": "2026-10-14T10:00:00.000Z"
+    }
+  }
+}
